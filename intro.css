@@ -1,0 +1,320 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.6;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 1.5rem;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff6347;
+}
+
+section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+#home {
+    background: url('home-bg.jpg') no-repeat center center/cover;
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-start;
+    margin-top: 60px;
+    /* offset for fixed header */
+}
+
+#home .hero h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+#home .hero p {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+#home .hero .btn {
+    text-decoration: none;
+    background: #ff6347;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#home .hero .btn:hover {
+    background: #e55333;
+}
+
+#services {
+    background: rgb(210, 180, 140);
+    
+    padding: 6rem 2rem;
+}
+
+#services h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.service-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.service {
+    background: #fff;
+    margin: 1rem;
+    padding: 2rem;
+    border-radius: 5px;
+    flex: 1 1 calc(25% - 2rem);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.service:hover {
+    transform: scale(1.05);
+    background: #f1f1f1;
+}
+
+.service i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.service h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+#about {
+    background: rgb(252, 241, 235);
+}
+
+#about,
+#contact {
+    padding: 6rem 2rem;
+} 
+
+#about h2,
+#contact h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+#about p,
+#contact form {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact form label {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+#contact form input,
+#contact form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contact form button {
+    margin-top: 1rem;
+    padding: 0.7rem 2rem;
+    border: none;
+    background: #333;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#contact form button:hover {
+    background: #ff6347;
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Slide-up animation */
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Applying animations */
+header {
+    animation: fadeIn 1s ease-in-out;
+}
+
+#home .hero {
+    animation: fadeIn 2s ease-in-out;
+}
+
+#services .service {
+    animation: slideUp 1s ease-in-out;
+}
+
+#about,
+#contact {
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Advanced and creative animations */
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slide-up animation */
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Slide-in from sides animation */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Rotate and fade animation */
+/* @keyframes rotateFade {
+    from {
+        opacity: 0;
+        transform: rotate(-180deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: rotate(0);
+    }
+} */
+
+/* Applying animations to sections */
+
+#home .hero {
+    animation: fadeIn 1.5s ease-out, rotateFade 2s ease-out;
+}
+
+#services .service {
+    animation: slideUp 1.5s ease-out;
+}
+
+#about {
+    animation: fadeIn 1.5s ease-out, slideIn 2s ease-out;
+}
+
+#contact {
+    animation: fadeIn 1.5s ease-out, slideIn 2s ease-out;
+}
